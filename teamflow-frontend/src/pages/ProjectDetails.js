@@ -5,7 +5,6 @@ import { projectsApi } from '../api/projectsApi';
 import { storiesApi } from '../api/storiesApi';
 import Spinner from '../components/common/Spinner';
 import Modal from '../components/common/Modal';
-import ConfirmDialog from '../components/common/ConfirmDialog';
 import { ProjectStatusBadge, StoryStatusBadge, PriorityBadge } from '../components/common/Badge';
 import Avatar from '../components/common/Avatar';
 import EmptyState from '../components/common/EmptyState';

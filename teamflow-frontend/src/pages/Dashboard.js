@@ -5,7 +5,7 @@ import { Doughnut, Bar } from 'react-chartjs-2';
 import { dashboardApi } from '../api/dashboardApi';
 import { useAuth } from '../context/AuthContext';
 import Spinner from '../components/common/Spinner';
-import { TaskStatusBadge, PriorityBadge } from '../components/common/Badge';
+import { TaskStatusBadge } from '../components/common/Badge';
 import { formatDate, isOverdue } from '../utils/helpers';
 
 ChartJS.register(ArcElement, Tooltip, Legend, CategoryScale, LinearScale, BarElement);

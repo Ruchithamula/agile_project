@@ -59,7 +59,7 @@ public class User {
     @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
     private Set<ProjectMember> projectMemberships = new HashSet<>();
 
-    @OneToMany(mappedBy = "assignedUser", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    @OneToMany(mappedBy = "assignedUser", fetch = FetchType.LAZY)
     private Set<Task> assignedTasks = new HashSet<>();
 
     @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
@@ -67,7 +67,6 @@ public class User {
 
     public User() {}
 
-    // Builder pattern
     public static Builder builder() { return new Builder(); }
     public static class Builder {
         private final User u = new User();
